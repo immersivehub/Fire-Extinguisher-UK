@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "KeyboardInputActions",
+    "maps": [
+        {
+            "name": "Keyboard",
+            "id": "298fb45e-e7fe-4869-9c3d-a47f72728ca1",
+            "actions": [
+                {
+                    "name": "Squeeze",
+                    "type": "Button",
+                    "id": "1b79d08d-75c9-4ecf-a458-7b3a8c62e25a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "8666fcf5-945e-44ac-a70c-ef4a64e47d51",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Squeeze",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b56c3f4f-4d3a-4851-9e14-ec3ed75d4213",
+                    "path": "<Keyboard>/w",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Squeeze",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
